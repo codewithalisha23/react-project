@@ -1,0 +1,92 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #74b9ff, #a29bfe);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main Container */
+.profile-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 20px;
+}
+
+/* Card ki Styling */
+.profile-card {
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  padding: 30px;
+  width: 450px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Gol Image ki Styling */
+.profile-image {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #6c5ce7;
+  background-color: #f1f2f6; /* Agar image load na ho to daira khali na lagay */
+  display: inline-block;
+  line-height: 130px; /* Text ko center karne ke liye */
+  color: #2d3436;
+  font-weight: bold;
+}
+
+/* Name Heading */
+.name {
+  font-size: 28px;
+  color: #2d3436;
+  margin: 15px 0 10px 0;
+}
+
+/* Bio Paragraph */
+.bio {
+  font-size: 15px;
+  color: #636e72;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* Skills Heading */
+.profile-card h2 {
+  font-size: 18px;
+  color: #2d3436;
+  border-bottom: 2px solid #f1f2f6;
+  padding-bottom: 8px;
+  margin-bottom: 15px;
+}
+
+/* Skills List (HTML, CSS, JS) */
+.skills-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+
+.skills-list li {
+  background: #6c5ce7;
+  color: white;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 500;
+  box-shadow: 0 4px 6px rgba(108, 92, 231, 0.2);
+}
