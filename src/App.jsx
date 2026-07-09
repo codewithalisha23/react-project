@@ -5,7 +5,6 @@ function App() {
   return (
    <> <div className="profile-container">
       <div className="profile-card">
-        {/* Filhal humne online placeholder image ka link daal diya hai */}
         <img 
           src="https://i.pinimg.com/originals/c6/c4/1a/c6c41a4ef8029804342bd9771efcc4d9.jpg" 
           alt="Profile" 
